@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
     ci:
-        uses: cirkuitnet/seocart/.github/workflows/extension-ci.yml@502f8689b985d403edeb8dea2c1f6535b6796233
+        uses: cirkuitnet/seocart/.github/workflows/extension-ci.yml@618b156d35eccc42ddb08947541d1bfa01e1bea8
         with:
             extension-type: payments
 
